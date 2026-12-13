@@ -148,7 +148,7 @@ These organisations act as **bidirectional hubs**, hosting early-career research
     <li><strong>Typical duration:</strong> short-term, objective-driven stays</li>
   </ul>
   <div class="note">
-    <strong>Mobility volume:</strong> to be added (reported as person-months).
+    <strong>Mobility volume:</strong> 83.5 person-months declared as at 1 December 2026, across 40 secondments involving 31 researchers.
   </div>
 </div>
 
