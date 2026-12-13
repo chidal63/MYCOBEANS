@@ -22,4 +22,4 @@ The project was presented by Nick Birse of Queen's University Belfast and by Chi
 
 Regulation and harmonisation were also on the programme, together with traceability and with the use of artificial intelligence in risk management along the feed chain.
 
-The companies in the room are the ones that buy, blend and sell the ingredients the project works on.
+The companies taking part are interested in the supply chain that the project follows.
