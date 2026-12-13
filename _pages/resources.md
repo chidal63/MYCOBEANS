@@ -46,7 +46,7 @@ A short video documenting representative secondment experiences within the MYCOB
 
 4. **Boonkanon, C., Uawisetwathana, U., Waesoh, N., Siwarak, K., Greer, B., Karoonuthaisiri, N., Elliott, C.T., Philp, R., Bradley, D., Petchkongkaew, A. (2026).**  
    A novel LC-MS/MS multi-group method for simultaneous determination of antimicrobial residues in legume-based alternative proteins.  
-   *npj Science of Food*.  
+   *npj Science of Food*, 10, 31.  
    DOI: [10.1038/s41538-025-00678-3](https://doi.org/10.1038/s41538-025-00678-3)
 
 5. **Noppakuadrittidej, P., Waesoh, N., Petchkongkaew, A. *et al.* (2025).**  
