@@ -89,6 +89,7 @@ Deliverables classified as public in the Grant Agreement are archived in the Zen
 ## Training and dissemination records
 
 - **Metabolomics investigation of gut microbiota-associated biotransformation of deoxynivalenol and zearalenone using the dynamic TNO in vitro model of the colon (TIM-2)** — poster, RAFA 2026 (Prague, 3–6 November 2026). DOI: [10.5281/zenodo.25152882](https://doi.org/10.5281/zenodo.25152882)
+- **Optimization and greenness evaluation of a hydrophobic NADES-based protocol for mycotoxin extraction from plant-based beverages** — poster, RAFA 2026 (Prague, 3–6 November 2026). DOI: [10.5281/zenodo.25155402](https://doi.org/10.5281/zenodo.25155402)
 - **MYCOBEANS Workshop — From Pore to Profile: nanopore microbiome sequencing** (Parma, 15–17 October 2025). DOI: [10.5281/zenodo.18063185](https://doi.org/10.5281/zenodo.18063185)
 - **LAMP technology for foodborne pathogen detection — hands-on workshop** (Parma, 2–3 February 2026). DOI: [10.5281/zenodo.18523633](https://doi.org/10.5281/zenodo.18523633)
 - **MYCOBEANS Seminar — MycoSMART technology demonstration** (Parma, 2025). DOI: [10.5281/zenodo.18523812](https://doi.org/10.5281/zenodo.18523812)
