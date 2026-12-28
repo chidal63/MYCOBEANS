@@ -49,15 +49,30 @@ A short video documenting representative secondment experiences within the MYCOB
    *npj Science of Food*, 10, 31.  
    DOI: [10.1038/s41538-025-00678-3](https://doi.org/10.1038/s41538-025-00678-3)
 
-5. **Noppakuadrittidej, P., Waesoh, N., Petchkongkaew, A. *et al.* (2025).**  
+5. **Della Monica, E., Kruasuwan, W., Wankaew, N., Arigul, T., Wongsurawat, T., Lazzi, C., Gatti, M., Levante, A. (2026).**  
+   Hybrid genome assembly and phenotypic assays reveal carbohydrate metabolism diversity in *Lacticaseibacillus* strains.  
+   *Applied Microbiology and Biotechnology*, 110, 275.  
+   DOI: [10.1007/s00253-026-13940-9](https://doi.org/10.1007/s00253-026-13940-9)
+
+6. **Noppakuadrittidej, P., Waesoh, N., Petchkongkaew, A. *et al.* (2025).**  
    Comprehensive Mycotoxin Analysis in Thai Rice: Method Development, Prevalence, Exposure Assessment and Health Risk Evaluation.  
    *Exposure and Health*, 17, 1337–1356.  
    DOI: [10.1007/s12403-025-00729-w](https://doi.org/10.1007/s12403-025-00729-w)
 
-6. **Malila, Y., Owolabi, I.O., Chotanaphuti, T., Sakdibhornssup, N., Elliott, C.T., Visessanguan, W., Karoonuthaisiri, N., Petchkongkaew, A. (2024).**  
+7. **Malila, Y., Owolabi, I.O., Chotanaphuti, T., Sakdibhornssup, N., Elliott, C.T., Visessanguan, W., Karoonuthaisiri, N., Petchkongkaew, A. (2024).**  
    Current challenges of alternative proteins as future foods.  
    *npj Science of Food*, 8, 53.  
    DOI: [10.1038/s41538-024-00291-w](https://doi.org/10.1038/s41538-024-00291-w)
+
+8. **Rollo, E., Siwarak, K., Waesoh, N., Uawisetwathana, U., Mihalache, O.A., Dall’Asta, C., Suman, M., Karoonuthaisiri, N. (2026).**  
+   Occurrence of multi-mycotoxins and tropane alkaloids in legume-based foods: a comparative exposure assessment between Italy and Thailand.  
+   *npj Science of Food*.  
+   DOI: [10.1038/s41538-026-01082-1](https://doi.org/10.1038/s41538-026-01082-1)
+
+9. **Crudo, F., Pedroni, L., Perugino, F., Call, F., Borsos, E., Rieger, J., Del Favero, G., Marko, D., Dall’Asta, C., Dellafiora, L. (2026).**  
+   Target fishing in the “kinome”: integrated in silico/in vitro discovery of novel kinase inhibitory activities of alternariol.  
+   *Archives of Toxicology*, online first.  
+   DOI: [10.1007/s00204-026-04608-4](https://doi.org/10.1007/s00204-026-04608-4)
 
 ---
 
@@ -66,6 +81,10 @@ A short video documenting representative secondment experiences within the MYCOB
 - **Dataset on the occurrence of multiple mycotoxins and tropane alkaloids in legume-based foods from Italy and Thailand (2026).**  
   132 commercial samples, 42 target compounds, analysed by UHPLC–MS/MS.  
   DOI: [10.5281/zenodo.18453940](https://doi.org/10.5281/zenodo.18453940)
+
+- **Background subtracted measurement data on PM2A Biolog microplates for strains of the genus *Lacticaseibacillus* (2026).**  
+  Carbon source utilization data supporting the genome–phenotype study of five strains.  
+  DOI: [10.5281/zenodo.19227448](https://doi.org/10.5281/zenodo.19227448)
 
 - **pulse-protein-trade-hubs_MYCOBEANS, v1.0 — FAOSTAT–Comtrade analysis (2020–2024).**  
   Data, analysis script and figures.  
