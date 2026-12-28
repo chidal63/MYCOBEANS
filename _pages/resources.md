@@ -66,7 +66,7 @@ A short video documenting representative secondment experiences within the MYCOB
 
 8. **Rollo, E., Siwarak, K., Waesoh, N., Uawisetwathana, U., Mihalache, O.A., Dall’Asta, C., Suman, M., Karoonuthaisiri, N. (2026).**  
    Occurrence of multi-mycotoxins and tropane alkaloids in legume-based foods: a comparative exposure assessment between Italy and Thailand.  
-   *npj Science of Food*.  
+   *npj Science of Food*, 10, 485.  
    DOI: [10.1038/s41538-026-01082-1](https://doi.org/10.1038/s41538-026-01082-1)
 
 9. **Crudo, F., Pedroni, L., Perugino, F., Call, F., Borsos, E., Rieger, J., Del Favero, G., Marko, D., Dall’Asta, C., Dellafiora, L. (2026).**  
